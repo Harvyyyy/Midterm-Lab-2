@@ -42,11 +42,11 @@ const Contact = () => {
           <form onSubmit={handleSubmit}>
             <div className="form-group">
               <label htmlFor="name" className="form-label">Full Name</label>
-              <input type="text" className="form-input" id="name" placeholder="John Doe" required />
+              <input type="text" className="form-input" id="name" placeholder="Full Name" required />
             </div>
             <div className="form-group">
               <label htmlFor="email" className="form-label">Email Address</label>
-              <input type="email" className="form-input" id="email" placeholder="you@example.com" required />
+              <input type="email" className="form-input" id="email" placeholder="example@gmail.com" required />
             </div>
             <div className="form-group">
               <label htmlFor="message" className="form-label">Message</label>

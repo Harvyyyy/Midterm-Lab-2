@@ -4,7 +4,7 @@ import '../styles/MissionVision.css';
 const MissionVision = () => {
   return (
     <div className="container mt-5">
-      <h2 className="page-header">Our Core Principles</h2>
+      <h2 className="page-header">PnC Mission and Vision</h2>
 
       <div className="vision-mission-container">
         {/* Mission Card */}
