@@ -16,7 +16,7 @@ const members = [
   { name: 'Parungan', img: parunganImage },
   { name: 'Penaflor', img: penaflorImage },
   { name: 'Pitogo', img: pitogoImage },
-  { name: 'Pocision', img: pocisionImage },
+  { name: 'Posicion', img: pocisionImage },
 ];
 
 const About = () => {
