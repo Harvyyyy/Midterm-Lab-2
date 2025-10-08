@@ -4,7 +4,7 @@ import '../styles/Contact.css';
 const Contact = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
-    alert('Form submitted! (Frontend Only)');
+    alert('Form submitted!');
   };
 
   return (
